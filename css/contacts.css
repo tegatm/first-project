@@ -1,0 +1,212 @@
+/* ============ CONTACTS PAGE — DARK ============ */
+
+.contacts-hero {
+  padding: 160px 0 60px;
+  text-align: center;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.contacts-hero h1 { margin-bottom: 16px; }
+.contacts-hero p {
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+.contacts-section { padding: 60px 0 100px; background: var(--bg); }
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 80px;
+}
+
+.contact-info {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 40px;
+  border-radius: var(--radius-lg);
+}
+
+.contact-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.contact-info .eyebrow { margin-bottom: 4px; }
+
+.contact-list {
+  list-style: none;
+  margin-top: 32px;
+}
+
+.contact-list li {
+  display: flex;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.contact-list li:last-child { border-bottom: none; }
+
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(212, 167, 106, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+
+.contact-text strong {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.contact-text span,
+.contact-text a {
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: 500;
+}
+.contact-text a:hover { color: var(--accent); }
+
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.social-btn {
+  width: 42px;
+  height: 42px;
+  background: rgba(212, 167, 106, 0.1);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: var(--transition);
+}
+
+.social-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+  transform: translateY(-3px);
+}
+
+/* BOOKING FORM */
+.booking-form {
+  background: var(--bg-3);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  padding: 40px;
+  border-radius: var(--radius-lg);
+}
+
+.booking-form .eyebrow { color: var(--accent); }
+.booking-form h2 { color: var(--text); font-size: 1.6rem; margin: 8px 0 24px; }
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* MAP */
+.map-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 400px;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212, 167, 106, 0.1), transparent 60%),
+    var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--text);
+}
+
+.map-placeholder .icon { font-size: 3rem; color: var(--accent); }
+.map-placeholder strong { font-size: 1.2rem; font-family: var(--font-display); }
+.map-placeholder span { font-size: 0.95rem; color: var(--text-muted); }
+
+/* HOURS */
+.hours-block {
+  background: var(--bg-2);
+  padding: 60px 0;
+  margin-top: 60px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.hours-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hour-day {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 20px 12px;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.hour-day.today {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+.hour-day strong {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.hour-day span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hour-day.today span { color: var(--bg); opacity: 0.8; }
+.hour-day.today strong { color: var(--bg); }
+
+@media (max-width: 900px) {
+  .contacts-grid { grid-template-columns: 1fr; }
+  .hours-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .form-row { grid-template-columns: 1fr; }
+}
